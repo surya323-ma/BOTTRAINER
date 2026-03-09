@@ -1,0 +1,1 @@
+# BotTrainer utils package
